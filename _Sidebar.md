@@ -1,3 +1,5 @@
+##  [ODQA 프로젝트 진행 과정의 기록](https://github.com/ODQA-TEAM-TAJO/ODQA-TEAM-TAJO/wiki/ODQA-프로젝트-진행-과정의-기록)
+
 ###  [Peer Session Records](https://github.com/ODQA-TEAM-TAJO/ODQA-TEAM-TAJO/wiki/Peer-Session-Records)
 - [4월 26일 월요일](https://github.com/ODQA-TEAM-TAJO/ODQA-TEAM-TAJO/wiki/4월-26일-월요일)
 - [4월 27일 화요일](https://github.com/ODQA-TEAM-TAJO/ODQA-TEAM-TAJO/wiki/4월-27일-화요일)
